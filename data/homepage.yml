@@ -3,7 +3,7 @@ showcase:
   enable: true
   title: "Hi, I'm Jeremy."
   subtitle: "Researcher | Founder"
-  description: "My dream is to build foundational tools that bring AI into healthcare safely and effectively.<br/><br/> I recently completed a <em>PhD in mathematics</em> at the <a target='_blank' href='https://www.cit.tum.de/en/cit/home/'>Technical University of Munich</a>, researching topological and geometric deep learning as a member of the <a target='_blank' href='https://aidos.group/'>AIDOS Lab</a>. I'm also a co-founder of <a target='_blank' href='https://trials.krv.ai/'>Krv Labs</a>, where we accelerate patient discovery in clinical trials by transforming complex eligibility criteria into reviewable longitudinal EHR searches. <br/><br/> Always looking for new opportunities to collaborate and exchange ideas—feel free to reach out!"
+  description: "My dream is to build foundational tools that bring AI into healthcare safely and effectively.<br/><br/> I recently completed a <em>PhD in mathematics</em> at the <a target='_blank' href='https://www.cit.tum.de/en/cit/home/'>Technical University of Munich</a>, researching topological and geometric deep learning as a member of the <a target='_blank' href='https://aidos.group/'>AIDOS Lab</a>. I'm also a co-founder of <a target='_blank' href='https://krv.ai/'>Krv Labs</a>, where we're building Renyi to put clinical trial pre-screening on autopilot: it reads each patient chart whole and answers every trial criterion from it, with the reason in plain English. <br/><br/> Always looking for new opportunities to collaborate and exchange ideas—feel free to reach out!"
   image:
     x: "images/jeremy-hs.png"
     _2x: "images/jeremy-hs.png"
